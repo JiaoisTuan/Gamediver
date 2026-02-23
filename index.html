@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Zoopita Game Fixed</title>
+    <style>
+        body{
+            margin:0;
+            background:#87CEEB;
+            overflow:hidden;
+            font-family:Arial;
+        }
+        canvas{
+            display:block;
+            margin:auto;
+            background:#c8f7c5;
+            border:3px solid black;
+        }
+        #score{
+            position:absolute;
+            top:10px;
+            left:50%;
+            transform:translateX(-50%);
+            font-size:24px;
+            font-weight:bold;
+        }
+        #gameOver{
+            position:absolute;
+            top:50%;
+            left:50%;
+            transform:translate(-50%,-50%);
+            font-size:40px;
+            color:red;
+            display:none;
+        }
+    </style>
+</head>
+<body>
+
+<div id="score">Điểm: 0</div>
+<div id="gameOver">GAME OVER</div>
+<canvas id="game" width="800" height="500"></canvas>
+<script src="Gamedirve.js"></script>
+
+</body>
+</html>
